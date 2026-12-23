@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/branding/app-icon-v1/icon-256.png" alt="Notiva icon" width="128" height="128" />
+</p>
+
 # Recording AI MVP Skeleton
 
 업무회의/대학교 수업 녹음을 업로드하고, 전사(STT)·요약·Q&A(RAG)를 제공하는 **Web(PWA) 우선 MVP** 프로젝트입니다.
